@@ -1,0 +1,10 @@
+#addstudent{
+    border: 2px solid black;
+    padding: 10px;
+    padding-left: 30px;
+    border-radius: 5px;
+}
+
+.formitem{
+    margin: 5px;
+}
